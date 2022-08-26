@@ -59,10 +59,19 @@ range를 쓰면 입력값이 어떻든 간에 index의 범위를 나타내줌. �
 
 -->
 
-## statement
+## if statement
 <!--
 
 Go에서는 if 조건 내부에 변수 선언해서 쓸 수 있음. 물론 그 경우에는 if 조건으로만 사용할 수 있음. 다른 곳에서는 그 변수 사용 못함.]
 variable expression 이라고 한다?
+
+-->
+
+## switch
+<!--
+
+switch 있지. 파이썬은 없...었구나 ㅋㅋㅋㅋㅋㅋㅋ 
+
+당연히 뭐 if랑 elseif 지옥들 있을 때 조금 더 체계적으로 코드 짤 수 있지. 여기서도 variable expression 쓸 수 있음.
 
 -->
