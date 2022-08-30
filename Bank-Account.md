@@ -14,3 +14,14 @@ Go에는 exception같은거 없다네... 그래서 무조건 프로그래머가 
 
 기본적으로 Go에서 지원해주는 메서드 있음. String. Println해서 struct 그 자체를 찍으면 기본적으로 주소가 string으로 출력이 나오는데 String으로 출력 내용을 변경시켜줄 수 있음.
 -->
+
+## map
+<!--
+
+dictionary만듬. Dictionary가 타입이라기보다 map[string]string의 별명(alias).
+
+struct에만 method를 추가하는게 아니라 type에 method를 추가할 수 있다?
+
+
+
+-->
